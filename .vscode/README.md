@@ -41,3 +41,6 @@ Tarun
 Purpose
 This project was developed to practice Python programming fundamentals and improve problem-solving skills
  Thank you for visiting my project!
+ ## Project Screenshots
+ ### Student Grade Calculator Output
+ ![Student Grade Calculator](screenshots/Student-Grade-Calculator-Output.png)
